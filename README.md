@@ -43,6 +43,7 @@ Inspired by [awesome-incident-response](https://github.com/meirwah/awesome-incid
 
 ## Live Monitoring
 - [Falco](https://falco.org/) - Cloud-native runtime security project, is the de facto Kubernetes threat detection engine.
+- [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard with real-time observability, AI-guided operations, and 20+ CNCF integrations (Argo, Kyverno, Prometheus, Falco, OPA/Gatekeeper). CNCF Sandbox project. ([GitHub](https://github.com/kubestellar/console))
 
 ## Penetration Testing
 - [docker-escape-tool](https://github.com/PercussiveElbow/docker-escape-tool) - Tool to test if you're in a Docker container and attempt simple breakouts.
